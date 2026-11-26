@@ -7,8 +7,8 @@ export default function MainContent() {
             <p>Frontend Developer</p>
             <p><a href="https://jason-portfolio-site-version2.netlify.app/">jasonstainer.portfolio</a></p>
             <div className="buttons">
-                <button type="button"><FaEnvelope />Email</button>
-                <button type="button"><FaLinkedin />LinkedIn</button>
+                <a href="mailto:pt.jasonw86@hotmail.co.uk"><FaEnvelope />Email</a>
+                <a href="https://www.linkedin.com/in/jason-stainer-35a4532b0/"><FaLinkedin />LinkedIn</a>
             </div>
             <section className="about">
                 <h2>About</h2>

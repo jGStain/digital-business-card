@@ -77,7 +77,7 @@ body {
     margin: 17px 0 26px;
 }
 
-.buttons button {
+.buttons a {
     display: flex;
     align-items: center;
     justify-content: center;
@@ -88,27 +88,36 @@ body {
     padding: 0 8px;
     border: 1px solid transparent;
     border-radius: 6px;
-    font-family: inherit;
     font-size: 14px;
     font-weight: 500;
+    text-decoration: none;
     cursor: pointer;
     box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+    transition: background-color 0.2s ease;
 }
 
-.buttons button:first-child {
+.buttons a:first-child {
     background-color: #FFFFFF;
     color: #374151;
     border-color: #D1D5DB;
 }
 
-.buttons button:last-child {
+.buttons a:last-child {
     background-color: #297FE5;
     color: #FFFFFF;
 }
 
-.buttons button svg {
+.buttons a svg {
     font-size: 14px;
     flex-shrink: 0;
+}
+
+.buttons a:first-child:hover {
+    background-color: #E5E7EB;
+}
+
+.buttons a:last-child:hover {
+    background-color: #1D6AC7;
 }
 
 .about {
