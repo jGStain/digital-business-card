@@ -1,0 +1,155 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #23252C;
+    font-family: 'Inter', sans-serif;
+    padding: 24px;
+}
+
+#root {
+    width: 100%;
+    max-width: 317px;
+}
+
+.card {
+    width: 100%;
+    background-color: #F5F5F5;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.card main {
+    padding: 21px 35px 48px;
+    background-color: #F5F5F5;
+    color: #2B283A;
+}
+
+.card main > h1 {
+    font-size: 25px;
+    font-weight: 700;
+    text-align: center;
+    line-height: 1.2;
+    margin: 0 0 6px;
+    color: #2B283A;
+}
+
+.card main > p {
+    text-align: center;
+    margin: 0;
+}
+
+.card main > p:first-of-type {
+    font-size: 13px;
+    font-weight: 400;
+    color: #F47D27;
+    margin-bottom: 9px;
+}
+
+.card main > p a {
+    font-size: 10.5px;
+    color: #4A4E74;
+    text-decoration: none;
+}
+
+.card main > p a:hover {
+    text-decoration: underline;
+}
+
+.buttons {
+    display: flex;
+    gap: 17px;
+    margin: 17px 0 26px;
+}
+
+.buttons button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    flex: 1;
+    min-width: 0;
+    height: 34px;
+    padding: 0 8px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.buttons button:first-child {
+    background-color: #FFFFFF;
+    color: #374151;
+    border-color: #D1D5DB;
+}
+
+.buttons button:last-child {
+    background-color: #297FE5;
+    color: #FFFFFF;
+}
+
+.buttons button svg {
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.about {
+    margin-bottom: 16px;
+}
+
+.about h2,
+.interest h2 {
+    font-size: 16px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 4px;
+    color: #2B283A;
+}
+
+.about p,
+.interest p {
+    font-size: 10.5px;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #4A4E74;
+    margin: 0;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 24px;
+    min-height: 64px;
+    padding: 15px;
+    background-color: #D5D4D8;
+}
+
+footer svg {
+    font-size: 25px;
+    color: #918E9B;
+    cursor: pointer;
+    transition: color 0.2s ease;
+}
+
+footer svg:hover {
+    color: #4A4E74;
+}
